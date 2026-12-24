@@ -210,8 +210,7 @@
     document.querySelectorAll('#placeList button').forEach((btn, i) => {
       btn.classList.toggle('active', i === index);
     });
-  }
-  const mapFrame = $('osmMap');
+    const mapFrame = $('osmMap');
   if (mapFrame) {
     const delta = 0.08;
     const bbox = [
@@ -221,6 +220,7 @@
       place.lat + delta
     ].join('%2C');
     mapFrame.src = `https://www.openstreetmap.org/export/embed.html?bbox=${bbox}&layer=mapnik&marker=${place.lat}%2C${place.lon}`;
+    }
   }
 
   function initMap() {
