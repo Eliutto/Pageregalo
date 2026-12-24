@@ -74,6 +74,12 @@
         desc: 'Un lugar mágico que nos cautivó con la inmensidad del lago.',
         lat: 4.93658,
         lon: -73.83314
+      },
+      {
+        name: 'La Mesa, Cundinamarca',
+        desc: 'Donde fuimos por primera vez a piscina, compartimos una charla inolvidable y vimos un atardecer muy bonito juntos, abrazados en la piscina.',
+        lat: 4.6305,
+        lon: -74.4628
       }
     ]
   };
@@ -199,7 +205,7 @@
     const desc = document.createElement('p');
     desc.textContent = place.desc;
 
-    details.append(title, desc,);
+    details.append(title, desc);
 
     document.querySelectorAll('#placeList button').forEach((btn, i) => {
       btn.classList.toggle('active', i === index);
