@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Para Yennifer ❤️ | Gerson</title>
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+  <div class="hero" id="intro">
+    <div>
+      <div class="eyebrow">Un regalo para ti</div>
+      <h1 id="introName">Yennifer</h1>
+      <div aria-hidden="true" class="envelope">
+        <div class="seal">♥</div>
+      </div>
+      <button class="btn" id="open" type="button">Toca para abrir ♥</button>
+      <p>Una historia que apenas comienza…</p>
+    </div>
+  </div>
+
+  <main class="wrap hidden" id="story">
+    <section class="section">
+      <div class="eyebrow" id="occasionText">Feliz Navidad · 24 de diciembre</div>
+      <h1 id="couple">Gerson &amp; Yennifer</h1>
+      <figure class="polaroid">
+        <img alt="Fotografía de portada" id="photo0" src="fotos/foto1.jpg" loading="lazy" />
+      </figure>
+      <div class="card">
+        <div class="counter">Juntos desde hace</div>
+        <div class="counter" id="elapsedDays">...</div>
+        <div aria-live="off" class="timer" id="elapsedTime">00 : 00 : 00</div>
+        <small id="startDateLabel">Desde el 26 de septiembre de 2026</small>
+      </div>
+    </section>
+
+    <section class="section">
+      <figure class="polaroid">
+        <img alt="Recuerdo compartido" id="photo1" src="fotos/foto2.jpg" loading="lazy" />
+      </figure>
+      <div class="card">
+        <div class="eyebrow">Nuestra canción</div>
+        <h2>Me gustas</h2>
+        <p>Joan Sebastian</p>
+        <div class="music">
+          <a class="btn" href="https://www.youtube.com/results?search_query=Joan+Sebastian+Me+gustas" rel="noopener noreferrer" target="_blank">
+            ♫ Escuchar en YouTube ↗
+          </a>
+        </div>
+        <p>
+          <label class="btn ghost upload">
+            🎶 Elegir audio MP3
+            <input accept="audio/*" hidden id="audioFile" type="file" />
+          </label>
+        </p>
+        <audio controls id="musicPlayer" loop preload="none"></audio>
+        <p aria-live="polite" id="audioStatus">
+          Para escuchar música sin salir de la página, selecciona un archivo de audio desde tu dispositivo.
+        </p>
+        <small>
+          Al abrir el sobre intentaremos iniciar el audio seleccionado. Si el navegador lo bloquea, pulsa ▶.
+        </small>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="card">
+        <div class="eyebrow">Mensaje privado</div>
+        <div aria-hidden="true" class="mini-envelope">
+          <span>♥</span>
+        </div>
+        <h2>Una carta para ti</h2>
+        <button class="btn" id="letterBtn" type="button">Abrir carta 💌</button>
+        <div class="bodytext hidden" id="letter" style="margin-top: 24px"></div>
+      </div>
+      <figure class="polaroid">
+        <img alt="Otro recuerdo" id="photo3" src="fotos/foto4.jpg" loading="lazy" />
+      </figure>
+    </section>
+
+    <section class="section">
+      <div class="card">
+        <h2 id="likesTitle">Lo que más amo de Yennifer</h2>
+        <div class="bodytext" id="likes"></div>
+      </div>
+      <figure class="polaroid">
+        <img alt="Fotografía en motocicleta" id="photo2" src="fotos/foto3.jpg" loading="lazy" />
+      </figure>
+    </section>
+
+    <section class="section">
+      <div class="card">
+        <div class="eyebrow">Dónde empezó todo</div>
+        <h2>Nuestros lugares</h2>
+        <p>Cuatro lugares, cuatro capítulos de nuestra historia.</p>
+        <div class="mapwrap">
+          <div aria-label="Mapa esquemático de Cundinamarca" class="mapback">
+            <span class="maplabel bogota">Bogotá</span>
+            <span class="maplabel norte">Norte ↑</span>
+            <span class="maplabel region">Cundinamarca · nuestros lugares</span>
+          </div>
+          <div class="markers" id="markers"></div>
+        </div>
+        <p class="mapnote">
+          Toca cada corazón para descubrir el recuerdo. Mapa ilustrativo sin conexión con ubicaciones aproximadas y enlace directo a OpenStreetMap.
+        </p>
+        <div aria-live="polite" class="placeDetails" id="placeDetails"></div>
+        <div class="placeList" id="placeList"></div>
+      </div>
+      <figure class="polaroid">
+        <img alt="Recuerdo de fogata" id="photo4" src="fotos/foto5.jpg" loading="lazy" />
+      </figure>
+    </section>
+
+    <section class="section">
+      <div class="card">
+        <div class="eyebrow">Cosas que quiero hacer contigo</div>
+        <h2>Nuestra lista</h2>
+        <div id="dreams"></div>
+      </div>
+      <h2>Nuestros vales de amor</h2>
+      <p>Canjéalos cuando quieras. Solo se pueden usar una vez en este navegador.</p>
+      <div id="vouchers"></div>
+      <div style="margin-top: 16px">
+        <button class="btn ghost" id="resetVouchers" type="button" style="font-size: 13px; padding: 10px 18px">
+          ↺ Reiniciar vales
+        </button>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="eyebrow">Tengo algo que preguntarte</div>
+      <div class="heart">♥</div>
+      <h2>¿Quisieras vivir un futuro incierto y lleno de amor?</h2>
+      <div class="actions">
+        <button class="btn" id="yes" type="button">Sí ♥</button>
+        <button class="btn ghost" id="no" type="button">No</button>
+      </div>
+      <p aria-live="polite" id="answer"></p>
+    </section>
+
+    <figure class="polaroid">
+      <img alt="Manos entrelazadas" id="photo5" src="fotos/foto6.jpg" loading="lazy" />
+    </figure>
+
+    <footer class="footer">
+      <p id="closing">
+        Yennifer,<br />
+        por todo lo que somos.<br />
+        <span style="color: #bd5369">Te quiero.</span>
+      </p>
+      <div class="eyebrow">Con cariño</div>
+      <p id="signature">Gerson</p>
+      <div>♥ Para siempre ♥</div>
+    </footer>
+  </main>
+
+  <button class="settings" id="settingsBtn" type="button">⚙ Personalizar</button>
+
+  <div aria-label="Personalizar plantilla" aria-modal="true" class="modal hidden" id="settingsModal" role="dialog">
+    <div class="dialog settingspanel">
+      <h2>Personalizar</h2>
+      <label>
+        Nombre de quien recibe
+        <input id="nameInput" value="Yennifer" />
+      </label>
+      <label>
+        Nombre de quien regala
+        <input id="senderInput" value="Gerson" />
+      </label>
+      <label>
+        Fecha de inicio
+        <input id="dateInput" type="date" value="2026-09-26" />
+      </label>
+      <label>
+        Ocasión
+        <input id="occasionInput" value="Feliz Navidad · 24 de diciembre" />
+      </label>
+      <div class="actions">
+        <button class="btn" id="apply" type="button">Aplicar</button>
+        <button class="btn ghost" id="closeSettings" type="button">Cerrar</button>
+      </div>
+      <small>Los cambios se aplican en esta sesión.</small>
+    </div>
+  </div>
+
+  <div aria-label="Fotografía ampliada" aria-modal="true" class="modal hidden" id="photoModal" role="dialog">
+    <div class="dialog photodialog">
+      <button class="btn ghost" id="closePhoto" type="button">Cerrar ✕</button>
+      <img alt="Fotografía ampliada" id="largePhoto" />
+    </div>
+  </div>
+
+  <div aria-label="Confirmar canje" aria-modal="true" class="modal hidden" id="confirmModal" role="dialog">
+    <div class="dialog">
+      <h2>¿Segura, mi amor? 💕</h2>
+      <p id="voucherText"></p>
+      <p>Este vale solo se puede usar una vez en este navegador.</p>
+      <div class="actions">
+        <button class="btn" id="confirm" type="button">Sí, canjear</button>
+        <button class="btn ghost" id="cancel" type="button">Cancelar</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="funciones.js"></script>
+</body>
+</html>

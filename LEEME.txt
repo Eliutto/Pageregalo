@@ -1,0 +1,15 @@
+Gerson & Yennifer - Código fuente estructurado y profesional (v3.1)
+
+ESTRUCTURA DE CARPETAS:
+- index.html      -> Estructura semántica y accesible.
+- estilos.css     -> Diseño visual organizado por componentes y responsive.
+- funciones.js    -> Lógica encapsulada en modo estricto ('use strict'), sin variables globales sueltas.
+- fotos/          -> Carpeta donde debes guardar foto1.jpg a foto6.jpg.
+
+MEJORAS IMPLEMENTADAS:
+1. Sin errores de carga: Todo el código se ejecuta dentro de DOMContentLoaded con validaciones nulas (?.) para evitar fallos en consola.
+2. Vales con opción de reinicio: Se agregó el botón "↺ Reiniciar vales" por si quieres probarlos antes de regalar la página.
+3. Lista de sueños limpia: Se eliminaron las entradas duplicadas ("Ver el amanecer" / "Ver una amanecer juntos." y "Bailar...").
+4. Mapa interactivo: Los 4 corazones (Choachí, Suesca, La Calera y Guatavita) se marcan automáticamente y el lugar activo queda resaltado en la lista.
+5. Audio local seguro: Validación de archivo antes de reproducir y liberación de memoria (URL.revokeObjectURL).
+6. Apertura: Mantén juntos index.html, estilos.css, funciones.js y la carpeta fotos/, luego abre index.html en Chrome, Edge o Safari.
