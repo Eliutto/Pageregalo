@@ -199,7 +199,7 @@
     const desc = document.createElement('p');
     desc.textContent = place.desc;
 
-    details.append(title, desc, link);
+    details.append(title, desc,);
 
     document.querySelectorAll('#placeList button').forEach((btn, i) => {
       btn.classList.toggle('active', i === index);
