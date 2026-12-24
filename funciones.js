@@ -31,11 +31,13 @@
       'Y entre todas esas cosas que me gustan de ti, hay una que tiene un lugar especial: tu forma de quererme. Porque no solo me haces sentir atraído por ti, también me haces sentir querido.',
     dreams: [
       'Viajar juntos',
-      'Ver el amanecer juntos',
-      'Ir a un concierto',
+      'Ver el amanecer',
+      'Un concierto',
       'Graduarnos juntos',
-      'Bailar toda la noche contigo',
-      'Ver las estrellas juntos'
+      'Bailar toda la noche',
+      'Bailar contigo',
+      'Ver las estrellas juntos',
+      'Ver un amanecer juntos'
     ],
     vouchers: [
       'Vale por un día sin decir que no.',
