@@ -211,6 +211,17 @@
       btn.classList.toggle('active', i === index);
     });
   }
+  const mapFrame = $('osmMap');
+  if (mapFrame) {
+    const delta = 0.08;
+    const bbox = [
+      place.lon - delta,
+      place.lat - delta,
+      place.lon + delta,
+      place.lat + delta
+    ].join('%2C');
+    mapFrame.src = `https://www.openstreetmap.org/export/embed.html?bbox=${bbox}&layer=mapnik&marker=${place.lat}%2C${place.lon}`;
+  }
 
   function initMap() {
   const listContainer = $('placeList');
