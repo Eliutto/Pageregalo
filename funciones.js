@@ -213,34 +213,21 @@
   }
 
   function initMap() {
-    const markersContainer = $('markers');
-    const listContainer = $('placeList');
-    if (!markersContainer || !listContainer) return;
+  const listContainer = $('placeList');
+  if (!listContainer) return;
 
-    markersContainer.innerHTML = '';
-    listContainer.innerHTML = '';
+  listContainer.innerHTML = '';
 
-    DATA.locations.forEach((place, i) => {
-      const marker = document.createElement('button');
-      marker.type = 'button';
-      marker.className = 'marker' + (place.special ? ' special' : '');
-      marker.textContent = '♥';
-      marker.title = place.name;
-      marker.setAttribute('aria-label', 'Ver recuerdo de ' + place.name);
-      marker.style.left = ((place.lon + 74.12) / 0.42) * 100 + '%';
-      marker.style.top = ((5.18 - place.lat) / 0.75) * 100 + '%';
-      marker.addEventListener('click', () => selectPlace(i));
-      markersContainer.append(marker);
+  DATA.locations.forEach((place, i) => {
+    const item = document.createElement('button');
+    item.type = 'button';
+    item.textContent = `♥ ${place.name}${place.special ? ' · Primera cita' : ''}`;
+    item.addEventListener('click', () => selectPlace(i));
+    listContainer.append(item);
+  });
 
-      const item = document.createElement('button');
-      item.type = 'button';
-      item.textContent = `♥ ${place.name}${place.special ? ' · Primera cita' : ''}`;
-      item.addEventListener('click', () => selectPlace(i));
-      listContainer.append(item);
-    });
-
-    selectPlace(0);
-  }
+  selectPlace(0);
+}
 
   function initContent() {
     DATA.photos.forEach((src, i) => {
