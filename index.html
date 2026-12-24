@@ -94,15 +94,16 @@
         <h2>Nuestros lugares</h2>
         <p>Cuatro lugares, cuatro capítulos de nuestra historia.</p>
         <div class="mapwrap">
-          <div aria-label="Mapa esquemático de Cundinamarca" class="mapback">
-            <span class="maplabel bogota">Bogotá</span>
-            <span class="maplabel norte">Norte ↑</span>
-            <span class="maplabel region">Cundinamarca · nuestros lugares</span>
-          </div>
-          <div class="markers" id="markers"></div>
-        </div>
+  <iframe
+    id="osmMap"
+    title="Mapa de nuestros lugares en Cundinamarca"
+    loading="lazy"
+    referrerpolicy="no-referrer-when-downgrade"
+    src="https://www.openstreetmap.org/export/embed.html?bbox=-74.02%2C4.45%2C-73.82%2C4.61&layer=mapnik&marker=4.52897%2C-73.92273">
+  </iframe>
+</div>
         <p class="mapnote">
-          Toca cada corazón para descubrir el recuerdo. Mapa ilustrativo sin conexión con ubicaciones aproximadas y enlace directo a OpenStreetMap.
+          Toca cualquier lugar en la lista de abajo para verlo en el mapa real y leer el recuerdo.
         </p>
         <div aria-live="polite" class="placeDetails" id="placeDetails"></div>
         <div class="placeList" id="placeList"></div>
