@@ -199,12 +199,6 @@
     const desc = document.createElement('p');
     desc.textContent = place.desc;
 
-    const link = document.createElement('a');
-    link.href = `https://www.openstreetmap.org/?mlat=${place.lat}&mlon=${place.lon}#map=12/${place.lat}/${place.lon}`;
-    link.target = '_blank';
-    link.rel = 'noopener noreferrer';
-    link.textContent = 'Ver ubicación real en OpenStreetMap ↗';
-
     details.append(title, desc, link);
 
     document.querySelectorAll('#placeList button').forEach((btn, i) => {
